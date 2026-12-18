@@ -1,8 +1,8 @@
 {
   "name": "nextjs-pnpm-template",
-  "description": "Tempalte Description",
+  "description": "Template Description",
   "displayName": "NextJS Template name",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packageManager": "pnpm@11.15.1",
   "private": false,
   "publisher": "marksoceanofcode",
